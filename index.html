@@ -35,12 +35,12 @@ const fail = m => { load.style.display = "flex"; document.getElementById("status
 canvas.addEventListener("contextmenu", e => e.preventDefault());
 canvas.addEventListener("wheel", e => e.preventDefault(), { passive: false });
 const s = document.createElement("script");
-s.src = "Build/f9500cbf21438bb3f7546c03f6c6effa.loader.js";
+s.src = "Build/1461d9e3be4ea69291e1b07c54c78871.loader.js";
 s.onerror = () => fail("Không tải được tệp của game. Hãy tải lại trang.");
 s.onload = () => createUnityInstance(canvas, {
-  dataUrl: "Build/e26b031eee66325d89602f2003986289.data.unityweb",
-  frameworkUrl: "Build/e44676daae7e9271540af40a27672079.framework.js.unityweb",
-  codeUrl: "Build/34d02ae476b07f4deeddb5922f7928c2.wasm.unityweb",
+  dataUrl: "Build/4bcab34eb893b04c3275a48315199422.data.unityweb",
+  frameworkUrl: "Build/c88427a69b29ef1d212f265865fb5368.framework.js.unityweb",
+  codeUrl: "Build/994b7c18a48693e309a5180ee1d05863.wasm.unityweb",
   streamingAssetsUrl: "StreamingAssets",
   companyName: "Pixel Studio",
   productName: "Van Phong Tac Nhan",
