@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Văn Phòng Tác Nhân</title>
+<meta name="description" content="Game điều hành một studio có 8 nhân viên AI tự quyết định. Chơi ngay trên trình duyệt.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23242e48'/><path d='M4 13V3h8v10z' fill='%23f2a33a'/><path d='M6 5h1v1H6zm3 0h1v1H9zM6 8h1v1H6zm3 0h1v1H9zm-2 3h2v2H7z' fill='%23242e48'/></svg>">
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: #141a2a; color: #e8ecf5; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; background: #141a2a; }
+.load { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; background: #141a2a; }
+.load h1 { margin: 0; font-size: 38px; line-height: 1.2; }
+.load h1 span { color: #f2a33a; }
+.load p { margin: 0; color: #9aa4b8; max-width: 460px; }
+.load a { color: #9aa4b8; }
+.track { width: min(360px, 80vw); height: 10px; border-radius: 5px; background: #242e48; overflow: hidden; }
+.bar { width: 0; height: 100%; background: #f2a33a; }
+.load p.error { color: #ff6b6b; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="-1"></canvas>
+<div id="load" class="load">
+  <h1>Văn Phòng <span>Tác Nhân</span></h1>
+  <div class="track"><div id="bar" class="bar"></div></div>
+  <p id="status">Đang tải game…</p>
+  <p>Nên chơi trên máy tính, dùng chuột và cửa sổ rộng.</p>
+  <p><a href="LICENSES.txt">Giấy phép đồ hoạ và phông chữ</a></p>
+  <p id="error" class="error" role="alert"></p>
+</div>
+<script>
+const canvas = document.getElementById("game"), load = document.getElementById("load");
+const fail = m => { load.style.display = "flex"; document.getElementById("status").textContent = "Không chạy được game."; document.getElementById("error").textContent = m; };
+canvas.addEventListener("contextmenu", e => e.preventDefault());
+canvas.addEventListener("wheel", e => e.preventDefault(), { passive: false });
+const s = document.createElement("script");
+s.src = "Build/f9500cbf21438bb3f7546c03f6c6effa.loader.js";
+s.onerror = () => fail("Không tải được tệp của game. Hãy tải lại trang.");
+s.onload = () => createUnityInstance(canvas, {
+  dataUrl: "Build/e26b031eee66325d89602f2003986289.data.unityweb",
+  frameworkUrl: "Build/e44676daae7e9271540af40a27672079.framework.js.unityweb",
+  codeUrl: "Build/34d02ae476b07f4deeddb5922f7928c2.wasm.unityweb",
+  streamingAssetsUrl: "StreamingAssets",
+  companyName: "Pixel Studio",
+  productName: "Van Phong Tac Nhan",
+  productVersion: "0.1.0",
+}, p => {
+  document.getElementById("bar").style.width = 100 * p + "%";
+  if (p >= 0.9) document.getElementById("status").textContent = "Đang khởi động…";
+}).then(() => { load.style.display = "none"; canvas.focus(); }, m => fail(String(m)));
+document.body.appendChild(s);
+</script>
+</body>
+</html>
