@@ -1,0 +1,20 @@
+{
+ "appearance": {
+  "skin": "#9a6444",
+  "hair": "#5b8fe0",
+  "hairStyle": "bald",
+  "eyes": "#2f5f9e",
+  "top": "#c9713f",
+  "topAccent": "#36b0b0",
+  "topStyle": "sweater",
+  "bottom": "#3f5f8c",
+  "shoes": "#ececec",
+  "accessory": "none",
+  "accessoryColor": "#2b2b33",
+  "lanyard": null,
+  "look": "m",
+  "facialHair": "mustache",
+  "bottomStyle": "pants"
+ },
+ "seed": 606
+}

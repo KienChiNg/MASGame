@@ -1,0 +1,20 @@
+{
+ "appearance": {
+  "skin": "#eab894",
+  "hair": "#d6ae68",
+  "hairStyle": "short",
+  "eyes": "#3c7a52",
+  "top": "#2f3b55",
+  "topAccent": "#dfe7ef",
+  "topStyle": "jacket",
+  "bottom": "#2e3e5e",
+  "shoes": "#d04848",
+  "accessory": "none",
+  "accessoryColor": "#2b2b33",
+  "lanyard": null,
+  "look": "m",
+  "facialHair": "mustache",
+  "bottomStyle": "pants"
+ },
+ "seed": 808
+}

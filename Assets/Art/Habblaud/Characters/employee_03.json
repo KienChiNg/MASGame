@@ -1,0 +1,20 @@
+{
+ "appearance": {
+  "skin": "#bd8560",
+  "hair": "#b0703c",
+  "hairStyle": "bob",
+  "eyes": "#2b2236",
+  "top": "#f1efe9",
+  "topAccent": "#e8e3d6",
+  "topStyle": "blouse",
+  "bottom": "#2c2c35",
+  "shoes": "#b88752",
+  "accessory": "bow",
+  "accessoryColor": "#efb54a",
+  "lanyard": null,
+  "look": "f",
+  "facialHair": "none",
+  "bottomStyle": "pants"
+ },
+ "seed": 303
+}

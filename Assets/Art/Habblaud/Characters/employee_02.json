@@ -1,0 +1,20 @@
+{
+ "appearance": {
+  "skin": "#ffe2cc",
+  "hair": "#e47aa8",
+  "hairStyle": "mohawk",
+  "eyes": "#3c7a52",
+  "top": "#3d4352",
+  "topAccent": "#36b0b0",
+  "topStyle": "hoodie",
+  "bottom": "#2e3e5e",
+  "shoes": "#6b4630",
+  "accessory": "none",
+  "accessoryColor": "#2b2b33",
+  "lanyard": null,
+  "look": "m",
+  "facialHair": "none",
+  "bottomStyle": "pants"
+ },
+ "seed": 202
+}

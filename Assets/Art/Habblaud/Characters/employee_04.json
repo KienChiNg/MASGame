@@ -1,0 +1,20 @@
+{
+ "appearance": {
+  "skin": "#eab894",
+  "hair": "#7cc45a",
+  "hairStyle": "wavy",
+  "eyes": "#3c7a52",
+  "top": "#e2604f",
+  "topAccent": "#f6e7c8",
+  "topStyle": "sweater",
+  "bottom": "#2c3655",
+  "shoes": "#2b2b33",
+  "accessory": "none",
+  "accessoryColor": "#2b2b33",
+  "lanyard": null,
+  "look": "m",
+  "facialHair": "none",
+  "bottomStyle": "pants"
+ },
+ "seed": 404
+}

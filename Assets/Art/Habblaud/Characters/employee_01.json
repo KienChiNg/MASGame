@@ -1,0 +1,20 @@
+{
+ "appearance": {
+  "skin": "#ffe2cc",
+  "hair": "#2b2530",
+  "hairStyle": "spiky",
+  "eyes": "#3c7a52",
+  "top": "#f2d16b",
+  "topAccent": "#8d66cf",
+  "topStyle": "blouse",
+  "bottom": "#5f6845",
+  "shoes": "#2b2b33",
+  "accessory": "none",
+  "accessoryColor": "#2b2b33",
+  "lanyard": null,
+  "look": "f",
+  "facialHair": "none",
+  "bottomStyle": "skirt"
+ },
+ "seed": 101
+}
