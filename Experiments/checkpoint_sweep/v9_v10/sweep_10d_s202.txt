@@ -1,0 +1,22 @@
+full_v9_3000k                ngày= 10  đúng hạn= 37.80%  trễ/ngày=11.30  khách được tiếp= 73.3%  hỗ trợ=  0.0  tranh= 12.9
+full_v9_1500k                ngày= 10  đúng hạn= 12.80%  trễ/ngày=15.60  khách được tiếp= 15.4%  hỗ trợ= 30.3  tranh=  0.0
+full_v9_1750k                ngày= 10  đúng hạn= 20.41%  trễ/ngày=14.90  khách được tiếp=  8.0%  hỗ trợ= 26.4  tranh=  0.1
+full_v9_2000k                ngày= 10  đúng hạn=  6.44%  trễ/ngày=17.00  khách được tiếp=  7.4%  hỗ trợ= 13.4  tranh=  0.0
+full_v9_2250k                ngày= 10  đúng hạn= 14.03%  trễ/ngày=13.80  khách được tiếp=  6.9%  hỗ trợ= 14.9  tranh=  0.0
+full_v9_2500k                ngày= 10  đúng hạn=  6.03%  trễ/ngày=17.70  khách được tiếp= 20.8%  hỗ trợ=  5.2  tranh=  0.0
+full_v9_2750k                ngày= 10  đúng hạn=  3.77%  trễ/ngày=15.20  khách được tiếp=  6.2%  hỗ trợ=  5.0  tranh=  0.1
+full_v9_3000k                ngày= 10  đúng hạn=  2.14%  trễ/ngày=17.20  khách được tiếp=  3.8%  hỗ trợ=  2.2  tranh=  0.0
+nocomm_v9_1500k              ngày= 10  đúng hạn= 26.36%  trễ/ngày=12.50  khách được tiếp= 40.0%  hỗ trợ= 42.6  tranh=  3.7
+nocomm_v9_1750k              ngày= 10  đúng hạn= 25.13%  trễ/ngày=13.90  khách được tiếp= 37.0%  hỗ trợ= 50.2  tranh=  3.8
+nocomm_v9_2000k              ngày= 10  đúng hạn= 28.91%  trễ/ngày=11.90  khách được tiếp= 54.2%  hỗ trợ= 50.2  tranh=  4.1
+nocomm_v9_2250k              ngày= 10  đúng hạn= 23.67%  trễ/ngày=15.40  khách được tiếp= 50.0%  hỗ trợ= 57.5  tranh=  5.1
+nocomm_v9_2500k              ngày= 10  đúng hạn= 35.86%  trễ/ngày=13.30  khách được tiếp= 53.1%  hỗ trợ= 58.3  tranh=  5.5
+nocomm_v9_2750k              ngày= 10  đúng hạn= 40.44%  trễ/ngày=10.90  khách được tiếp= 59.3%  hỗ trợ= 54.3  tranh=  4.5
+nocomm_v9_3000k              ngày= 10  đúng hạn= 35.41%  trễ/ngày=13.10  khách được tiếp= 65.9%  hỗ trợ= 61.3  tranh=  6.8
+nocomm_v9b_1500k             ngày= 10  đúng hạn= 27.08%  trễ/ngày=13.40  khách được tiếp= 55.6%  hỗ trợ= 55.3  tranh=  4.8
+nocomm_v9b_1750k             ngày= 10  đúng hạn= 34.48%  trễ/ngày=11.00  khách được tiếp= 62.5%  hỗ trợ= 52.5  tranh=  6.1
+nocomm_v9b_2000k             ngày= 10  đúng hạn= 28.09%  trễ/ngày=13.70  khách được tiếp= 47.8%  hỗ trợ= 57.3  tranh=  5.2
+nocomm_v9b_2250k             ngày= 10  đúng hạn= 29.80%  trễ/ngày=12.40  khách được tiếp= 58.1%  hỗ trợ= 51.0  tranh=  6.9
+nocomm_v9b_2500k             ngày= 10  đúng hạn= 32.30%  trễ/ngày=12.30  khách được tiếp= 58.1%  hỗ trợ= 52.5  tranh=  8.2
+nocomm_v9b_2750k             ngày= 10  đúng hạn= 37.96%  trễ/ngày=11.00  khách được tiếp= 63.0%  hỗ trợ= 56.4  tranh=  9.4
+nocomm_v9b_3000k             ngày= 10  đúng hạn= 40.76%  trễ/ngày= 9.40  khách được tiếp= 65.4%  hỗ trợ= 57.7  tranh=  9.7

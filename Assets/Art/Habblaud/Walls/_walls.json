@@ -1,0 +1,99 @@
+{
+ "theme0": {
+  "base": "#eef1f4",
+  "trim": "#9fb0c4",
+  "pattern": "plain",
+  "cap": "#4f5466"
+ },
+ "theme1": {
+  "base": "#f6f0e5",
+  "trim": "#b99f7a",
+  "pattern": "stripes",
+  "cap": "#505464"
+ },
+ "theme2": {
+  "base": "#f1f3ea",
+  "trim": "#93a487",
+  "pattern": "wood_panel",
+  "cap": "#4f5565"
+ },
+ "theme3": {
+  "base": "#f3f1f8",
+  "trim": "#a59cc4",
+  "pattern": "plain",
+  "cap": "#4f5466"
+ },
+ "theme4": {
+  "base": "#f8f1eb",
+  "trim": "#c99a83",
+  "pattern": "plain",
+  "cap": "#505465"
+ },
+ "theme5": {
+  "base": "#eef6f4",
+  "trim": "#7fb3a6",
+  "pattern": "stripes",
+  "cap": "#4f5566"
+ },
+ "theme6": {
+  "base": "#e8eaee",
+  "trim": "#6d7583",
+  "pattern": "brick",
+  "cap": "#4e5465"
+ },
+ "theme7": {
+  "base": "#f9f2f4",
+  "trim": "#c08ea0",
+  "pattern": "stripes",
+  "cap": "#505566"
+ },
+ "theme8": {
+  "base": "#eef4fa",
+  "trim": "#8aa6c8",
+  "pattern": "wood_panel",
+  "cap": "#4f5566"
+ },
+ "theme9": {
+  "base": "#f4efe8",
+  "trim": "#8a6a52",
+  "pattern": "wood_panel",
+  "cap": "#4f5465"
+ },
+ "kitchen": {
+  "base": "#f4f6f7",
+  "trim": "#8fa3b5",
+  "pattern": "tiles",
+  "cap": "#4f5566"
+ },
+ "bathroom": {
+  "base": "#eef3f6",
+  "trim": "#7d9bb3",
+  "pattern": "tiles",
+  "cap": "#4f5566"
+ },
+ "lounge": {
+  "base": "#f3ece2",
+  "trim": "#9a7652",
+  "pattern": "wood_panel",
+  "cap": "#4f5464"
+ },
+ "meeting": {
+  "base": "#eaf1f8",
+  "trim": "#7f9cc0",
+  "pattern": "glass",
+  "cap": "#4e5466"
+ },
+ "lobby": {
+  "base": "#f2f0ec",
+  "trim": "#a89f92",
+  "pattern": "marble",
+  "cap": "#4f5465"
+ },
+ "exterior": {
+  "base": "#cfc8bf",
+  "trim": "#8a8178",
+  "pattern": "brick",
+  "exterior": true,
+  "cap": "#575b66"
+ }
+}

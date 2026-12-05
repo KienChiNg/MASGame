@@ -1,0 +1,311 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6596a7d1e5db3e34e90199583b74dde9, type: 3}
+  m_Name: employee_04
+  m_EditorClassIdentifier: Assembly-CSharp::MASGame.CharacterSpriteSet
+  rows:
+  - name: stand_down
+    frameSeconds: 0.65
+    frames:
+    - {fileID: 99573185, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 228808122, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: stand_left
+    frameSeconds: 0.65
+    frames:
+    - {fileID: -1157669051, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1599968749, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: stand_right
+    frameSeconds: 0.65
+    frames:
+    - {fileID: -122531744, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1412487398, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: stand_up
+    frameSeconds: 0.65
+    frames:
+    - {fileID: -610280302, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1732127169, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_down
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 1125647688, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -814351247, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1585380547, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 15007629, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_left
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -583506899, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1979487687, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1731127860, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1289414532, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_right
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -1648889725, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -773140816, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -2134412292, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1515832767, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_up
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -196439216, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 35925065, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1501270092, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1270719252, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: run_down
+    frameSeconds: 0.095
+    frames:
+    - {fileID: 1062393230, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1535004918, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1537473529, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 568953536, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: run_left
+    frameSeconds: 0.095
+    frames:
+    - {fileID: 454284283, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1693366736, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 727815798, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 367187889, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: run_right
+    frameSeconds: 0.095
+    frames:
+    - {fileID: -1394954468, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -771088545, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -239553909, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -2028477735, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: run_up
+    frameSeconds: 0.095
+    frames:
+    - {fileID: 1934716649, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1400110001, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 343092962, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 249753438, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_coffee_down
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -979434273, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -301175259, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -377979158, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -531962011, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_coffee_left
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 1784787348, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1568994007, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -227219239, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 756956779, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_coffee_right
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 2147358715, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1029339084, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1719404336, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1129557837, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_coffee_up
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 543862038, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 2040416539, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 2084011328, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -2147096039, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_papers_down
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 2023879378, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -413302, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1523072950, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 472515317, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_papers_left
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -1575648527, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 242843862, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -324849873, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -256424665, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_papers_right
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 208033387, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -941604336, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1596604819, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1543953831, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: walk_papers_up
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -2041020825, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -307733128, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1743152730, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1304943803, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: sit_down
+    frameSeconds: 0.8
+    frames:
+    - {fileID: 370215973, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1266691289, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: sit_left
+    frameSeconds: 0.8
+    frames:
+    - {fileID: 103295446, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1293248155, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: sit_right
+    frameSeconds: 0.8
+    frames:
+    - {fileID: -46991106, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1852091472, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: sit_up
+    frameSeconds: 0.8
+    frames:
+    - {fileID: -1980946974, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1023132290, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: talk_down
+    frameSeconds: 0.28
+    frames:
+    - {fileID: 1129280220, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1617239482, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: talk_left
+    frameSeconds: 0.28
+    frames:
+    - {fileID: 453295213, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -110176351, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: talk_right
+    frameSeconds: 0.28
+    frames:
+    - {fileID: -547592742, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 316505656, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: talk_up
+    frameSeconds: 0.28
+    frames:
+    - {fileID: 1690331153, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 364295695, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: type_up
+    frameSeconds: 0.12
+    frames:
+    - {fileID: 475838233, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1903303215, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1020102971, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1397838950, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: type_down
+    frameSeconds: 0.12
+    frames:
+    - {fileID: -1499883876, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -312795021, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -486237662, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -341381049, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: sleep_up
+    frameSeconds: 1
+    frames:
+    - {fileID: 2144574023, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -315740772, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: sleep_down
+    frameSeconds: 1
+    frames:
+    - {fileID: -1356322230, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -651440684, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: wait_up
+    frameSeconds: 0.48
+    frames:
+    - {fileID: 207637494, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1413108286, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: wait_down
+    frameSeconds: 0.48
+    frames:
+    - {fileID: 1957341921, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -605536202, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: raise_hand_down
+    frameSeconds: 0.32
+    frames:
+    - {fileID: -473513719, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 688359605, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: raise_hand_seated_up
+    frameSeconds: 0.32
+    frames:
+    - {fileID: 1250155911, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1972405057, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: raise_hand_seated_down
+    frameSeconds: 0.32
+    frames:
+    - {fileID: 128942675, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -261112560, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: drink_coffee_down
+    frameSeconds: 0.7
+    frames:
+    - {fileID: -1373148817, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -2055632984, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: drink_coffee_up
+    frameSeconds: 0.7
+    frames:
+    - {fileID: -624614230, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1123631845, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: use_up
+    frameSeconds: 0.38
+    frames:
+    - {fileID: -956761684, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1125358436, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: read_papers_down
+    frameSeconds: 1.1
+    frames:
+    - {fileID: -979310247, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -585246031, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: read_seated_up
+    frameSeconds: 1.1
+    frames:
+    - {fileID: 842580328, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 514326361, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: stretch_down
+    frameSeconds: 0.8
+    frames:
+    - {fileID: -1312185335, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1650020696, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: play_left
+    frameSeconds: 0.2
+    frames:
+    - {fileID: -944431829, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 355783024, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: play_right
+    frameSeconds: 0.2
+    frames:
+    - {fileID: 458359863, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -862311178, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: game_seated_up
+    frameSeconds: 0.15
+    frames:
+    - {fileID: -785059462, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 239266772, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: game_up
+    frameSeconds: 0.15
+    frames:
+    - {fileID: 982407241, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 869083630, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: phone_seated_down
+    frameSeconds: 0.8
+    frames:
+    - {fileID: 11042937, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: -1214974492, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: cheer_down
+    frameSeconds: 0.26
+    frames:
+    - {fileID: 1954837608, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1815962819, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: laugh_down
+    frameSeconds: 0.19
+    frames:
+    - {fileID: -17566, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1370194197, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: sulk_down
+    frameSeconds: 1.3
+    frames:
+    - {fileID: 1071178378, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 1164248014, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+  - name: rps_down
+    frameSeconds: 0.3
+    frames:
+    - {fileID: 2131356047, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}
+    - {fileID: 395421171, guid: 5d9d89bcc27d22c4d9bdea0c5c05f84b, type: 3}

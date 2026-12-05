@@ -1,0 +1,20 @@
+{
+ "appearance": {
+  "skin": "#9a6444",
+  "hair": "#3f2c22",
+  "hairStyle": "pigtails",
+  "eyes": "#5a3b22",
+  "top": "#c9713f",
+  "topAccent": "#b04a5a",
+  "topStyle": "tshirt",
+  "bottom": "#2c2c35",
+  "shoes": "#2b2b33",
+  "accessory": "bow",
+  "accessoryColor": "#e2604f",
+  "lanyard": null,
+  "look": "f",
+  "facialHair": "none",
+  "bottomStyle": "shorts"
+ },
+ "seed": 707
+}

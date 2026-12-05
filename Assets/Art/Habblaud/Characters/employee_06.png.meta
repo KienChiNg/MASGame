@@ -1,0 +1,3350 @@
+fileFormatVersion: 2
+guid: 7843196087dede54c83c3886eb170139
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: employee_06_stand_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1734
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac554ddb3640fc649a9220887dbb50e3
+      internalID: 856831843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stand_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1734
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72275238bf572734b9f2840e75f56842
+      internalID: -1838486392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stand_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1700
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72f38e1dd340ce94ebb6c066effacbd7
+      internalID: 1480758670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stand_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1700
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e6c5fe2e4b591846a22fc4fdd5b5142
+      internalID: -1276769610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stand_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1666
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c286daa8582a7a641acc03e2fd4a7acb
+      internalID: 2056086955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stand_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1666
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1779f3b778745f440aff232a9fe1905b
+      internalID: -1235456685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stand_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1632
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd067646d95cda0479f6830c5bedcd12
+      internalID: -541914542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stand_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1632
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe2dc0866ba9ed1469d17d9572b0f610
+      internalID: -255530244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1598
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0132279be2f0e24db84b28c2555b005
+      internalID: -1516325433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1598
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 952bfbb95be6f214cb00751bc7642a44
+      internalID: -617739872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_down_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1598
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e91bf4d09b235640b08b38cf367cdb6
+      internalID: -2132059765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_down_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1598
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3410aa599192b104796e126e2f65c43e
+      internalID: 1922061775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1564
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 708730a52429e3342a4cee4b9a03a6bd
+      internalID: 155196306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1564
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824d86b6e3469ff4f8dd88cb33998806
+      internalID: -1431540018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_left_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1564
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09368880ab7fa584fb35d589f589ab30
+      internalID: -188740506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_left_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1564
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7bf927d36440014db690a4e5ad9cc80
+      internalID: 1605958377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1530
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9292325f90f7d24418c84deb9e1766a6
+      internalID: 972166368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1530
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af95c6a35f99dc34dafad02f0cdc09fd
+      internalID: -2052463618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_right_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1530
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1414086f92befe84c8b3e6afa7f82595
+      internalID: -650362302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_right_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1530
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa9d99b2aac3aa248b0c6da416ccaa0a
+      internalID: 1422576456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1496
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d341f5ec4e878ea459e0854e514abf25
+      internalID: -1425028407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1496
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d794935e15c04d44937ba66ffa1afbd
+      internalID: 495186516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_up_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1496
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 006bee3d7d859f842ab616eb2fec59fd
+      internalID: 1860094279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_up_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1496
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e013424b131ac094994a779602a7e28b
+      internalID: -709823750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1462
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e2853c9536f8146ab1fdcd2bc96b69
+      internalID: 243270344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1462
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f50aa6076338445ae1f6eac805b7a4
+      internalID: 535721147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_down_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1462
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75fcd651595ee5e4dbedd434f8b8696b
+      internalID: 601738000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_down_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1462
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d9688fc415646244b0123f5dfbacfc3
+      internalID: -1960889808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1428
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 578b31ea1343b384298b6161ab5bab34
+      internalID: 809254928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1428
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1415ee3b1aced174fa45102b9a769073
+      internalID: 1933130910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_left_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1428
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d185dfffb9b0d14da478749a39a95a7
+      internalID: -661892667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_left_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1428
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bac5ff71b080267408ede0805b910989
+      internalID: -1619287567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1394
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a51e93fa252393240bfbfaaf938854f3
+      internalID: 893286793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1394
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9df8064ac070a54badc36f6212e4255
+      internalID: -151072928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_right_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1394
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 712687e5ccb65224c9c7ddd0c45fb3cf
+      internalID: -2116690889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_right_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1394
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aae7166229f34d499a9de0b733f832a
+      internalID: 2092648357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1360
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d45a2b47422b8cb45b7a7369cc7926f9
+      internalID: 389524704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1360
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9de4698736362346ab6323575cc7954
+      internalID: -1522270158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_up_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1360
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2341e5bbd8a9ac479328972dffa8d34
+      internalID: 1289113409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_run_up_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1360
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9be5e3186a2845b4291717ded8e8c0ea
+      internalID: 1155385340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1326
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 883e86cfc6484f94bbdc58313d4f2210
+      internalID: -491992176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1326
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90e12791955d7b488a53d9e75f8c0e5
+      internalID: 260081943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_down_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1326
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4b30775723f1cb4eab46a4f077b6286
+      internalID: 1976933351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_down_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1326
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70beae54e1defb6478207590e6448cef
+      internalID: 1236766752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1292
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4f87eb326a14047a3e6a34dbc570fb
+      internalID: 1349848110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1292
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b66dd83ffd320ec48a5636c6442eba24
+      internalID: 458322876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_left_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1292
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7dd5a5381c4ebe459cd9cd669d1fd60
+      internalID: -1689715200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_left_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1292
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1327ab395d3ad4f4084dc6684e824afe
+      internalID: -912952820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1258
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65d41ee85ce731f49abef66806273fcc
+      internalID: 1120787998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1258
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be55ce9b3e04aad4ba867c9e0679f12c
+      internalID: 2039397035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_right_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1258
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c7d3c5d07bf7c847a9286dbececc6d1
+      internalID: 1063330745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_right_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1258
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e653e74ea717de0468924bc22082f92b
+      internalID: -481393872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1224
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b4ea3815223fa47ba4a0aef52f039c
+      internalID: 414580307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1224
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4840e0aec2713843a2ccdffc46df025
+      internalID: -229060877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_up_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1224
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f14e827c5ec4149b15c1534c87c1f5
+      internalID: 482960884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_coffee_up_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1224
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1da28758af59ac9469fc96d0af1eee9c
+      internalID: -254691405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1190
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e574174ee76b03d4686ed76490d5a5b8
+      internalID: 1469878351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1190
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43f0d208f9d2bd48ae2ecda55f5f500
+      internalID: -798993154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_down_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1190
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8db43a6196602a4b846784c9538b4d1
+      internalID: 2028645364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_down_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1190
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d493a64b9ff6efe41bbbdc6ff8675dbc
+      internalID: 781136738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1156
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 189f2172d8617ba4fa8456b865639c84
+      internalID: 259950517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1156
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33df2168ae0c8346a764078847ac813
+      internalID: 1554939117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_left_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1156
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a16b6beadcf0d84a8dc71af6597dd92
+      internalID: -1471964415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_left_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1156
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c36de621da77f46b65dd9b670fee4d
+      internalID: -1313438655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1122
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1c6e9a2dc8a9494c951f546edbba55a
+      internalID: -1009522656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1122
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 161086104782365439c67f444c2afbc0
+      internalID: -325572454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_right_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1122
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55eace78d910dcf43a954a38f9bb0461
+      internalID: -718122132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_right_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1122
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cdce2ee5ea853640bc3d61c72e46f0b
+      internalID: 2140889914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 794240d96bfe79f42b938528d8461076
+      internalID: -2010567870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1088
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f981b2fe9551e44282f58ee4c89deb5
+      internalID: -804386747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_up_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1088
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0239ede6311d69c46bb6fc71d90910d2
+      internalID: 1144799408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_walk_papers_up_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1088
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 444e697815bafbd4eb005501430b15ec
+      internalID: 1181365479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1054
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0915000be9da6434383783b0acb8d6de
+      internalID: 549901627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1054
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31cb1e4a8280fa94f85027009ef8ab8e
+      internalID: 856021445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1020
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 630a7f778bf8afc469c319ec4062c886
+      internalID: 63997436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1020
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9543883be834d428bf158ecb8a18ba
+      internalID: 1680072284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 986
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1c4f6f4a6dfda4f8a0ddbb14fd567c
+      internalID: -1351689034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 986
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ff0b1dca2190f4bad0a5f2e88f35a5
+      internalID: -209385484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 237e7be31f589b040bc93f1b470eba03
+      internalID: 1890203191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sit_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 952
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fccde291a9d6cc948afa8bcab6cf028f
+      internalID: 620705250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 918
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 521429cf4f1d0774dac67f260644b1e6
+      internalID: 1296305644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 918
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3184847d0207af64d8074c251691eef8
+      internalID: 309502031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 884
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad47b328d73ff9e4abf3b9ddd92b5579
+      internalID: 563832280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 884
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f47672f9445d8a1458399c37e922b4b5
+      internalID: -2101990632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 850
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 726ed94c7411d3241a276e7f70f17f10
+      internalID: -85050034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 850
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 368e9b9637e32064cbdda92a59e554c3
+      internalID: -158973843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1d319e70d514ea428ea7c2b7967766b
+      internalID: -1481499985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_talk_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 816
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 779b09dc1684350499b7005cd23fc005
+      internalID: -166097518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 782
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5830731d19b1a242bdf50bf80ae5fca
+      internalID: 1856062592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 782
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afa72ac8d4be8424e9ff90de7a0cea5d
+      internalID: -809532114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_up_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 782
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db54538f07151d24ea6a5ff5936a5929
+      internalID: -802296954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_up_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 782
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f8781a4acb24744aa6c30b5bbafeae
+      internalID: 641579585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 748
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f94147eff6e7a5b41aae5568bfbf02f1
+      internalID: -516832526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 748
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7a71ee3f3509848b0618a86355e612
+      internalID: 1112078230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_down_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 748
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba28ce4bae21da42808b696fddcd8f3
+      internalID: -488055831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_type_down_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 748
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8082f39f42fb643bac2f692a32637b
+      internalID: 1125777426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sleep_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 714
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c655b87192f254f9aa90ef08c6c997
+      internalID: -450893293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sleep_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 714
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc73bd465e23cda43b9db614a7039500
+      internalID: -83623513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sleep_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6289d03cf06f9c74b8e19c7e4cffd575
+      internalID: -812897302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sleep_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 680
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99d31aa651fab6a4895ad46edaa83bee
+      internalID: -723092411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_wait_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 646
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02b6af126734d624b8a6d1c461863b7b
+      internalID: 1514714055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_wait_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 646
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b60de80b6a399d438fff26ec96f1875
+      internalID: -704486736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_wait_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 612
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b9b8ce11d15ec6468b4ac906dd8cf70
+      internalID: 1813049592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_wait_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 612
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e33a3d2c73a2d964787135e88fc8f03a
+      internalID: -491119894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_raise_hand_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 578
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b144e1e6fc7f6984ab552de5024c0eab
+      internalID: 71844674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_raise_hand_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 578
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb811524a80266b4aa49c307f362946c
+      internalID: 508569761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_raise_hand_seated_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d884fb10767f4934b96883ba2397de33
+      internalID: 2018989243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_raise_hand_seated_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 544
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30f406c827b202c41b8b840ff062253e
+      internalID: 276047727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_raise_hand_seated_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 510
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c41990835bdff3419f0516ace08c9ff
+      internalID: 1164712890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_raise_hand_seated_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 510
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c4850c35fd5f04ba04d91e437e197b
+      internalID: 1719280631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_drink_coffee_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 476
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ef144eb119dfb46911f72ff4d519ec
+      internalID: -1070705363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_drink_coffee_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 476
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10185dfc7bac0b0468c649aed62daed6
+      internalID: 1119498889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_drink_coffee_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 442
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdd35e6d479d5494ab7bfe0a045191f6
+      internalID: -786934374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_drink_coffee_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 442
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01ff3cabf95db4498a294f08c900aee
+      internalID: 418400725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_use_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf287e1311a3cb5488f2b3876701ab1a
+      internalID: -2008303989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_use_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 408
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a8584f43ce08d84fb964966963ec7d8
+      internalID: -1860789317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_read_papers_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 374
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66343dd78f2abfc4c8346722e281af42
+      internalID: 1253300228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_read_papers_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 374
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd7bd886764b57c4285c25d726c23349
+      internalID: 786941846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_read_seated_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 340
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f49d7dffdfafc4788cdd6f3b8c6401
+      internalID: -219174493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_read_seated_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 340
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a86b982400497d4c8b9580eb611d901
+      internalID: 205341742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stretch_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 306
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b978f88677207ee489c10d404f000b66
+      internalID: -1599339868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_stretch_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 306
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a795261cf35b845b7eac48cad5309d
+      internalID: 770575537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_play_left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ba2165c6b5276a44ad64107742ecf81
+      internalID: -2087471704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_play_left_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 272
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4d1d24a8f6871043b05eb9ad1450edf
+      internalID: -596755760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_play_right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 238
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69d6e5326c0b20d41a9587bf1cb65cd4
+      internalID: 1307871044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_play_right_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 238
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b2a23731237c1b40ac85eceefb13648
+      internalID: 1506773865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_game_seated_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 204
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0396c110dbf837149bc50a1e4e5d139e
+      internalID: -615428876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_game_seated_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 204
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e5375883f4e754ea0a560146b5dccd
+      internalID: -1284633737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_game_up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 170
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ab09dda2b62a3a458d1142af2029d4b
+      internalID: -1714937525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_game_up_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 170
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b7e651884bc39478fed57825f8f6d8
+      internalID: 1284389839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_phone_seated_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99bf135d9296da64bb94a20e0f2f7ec9
+      internalID: -601173141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_phone_seated_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 136
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a4313bc1c40b1047abc089ef8dedde5
+      internalID: 493931953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_cheer_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79edfeb34a6a9749bcecddfcf5906bb
+      internalID: 867525636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_cheer_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 102
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7006b01c558f9b34e891e62507d2e2a2
+      internalID: 1920261416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_laugh_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c10de082301a4042a4f324bf39a40f8
+      internalID: -1449955849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_laugh_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 68
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dbffe1e1c3baef42ba88c564a0e8fc3
+      internalID: -1723536375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sulk_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 635207b7e974a7e4b99326046814c846
+      internalID: -1950737927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_sulk_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 34
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ce52bd7933e774b8751af8b0fbcc99
+      internalID: 1444984133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_rps_down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed412be46a2dc32458d60206502f1ee6
+      internalID: -1715020508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: employee_06_rps_down_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 24
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0882353}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc83c89681f6aec41a866e21e87d4952
+      internalID: 708795871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 28667d075e0ae764898332a7003c113f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      employee_06_cheer_down_0: 867525636
+      employee_06_cheer_down_1: 1920261416
+      employee_06_drink_coffee_down_0: -1070705363
+      employee_06_drink_coffee_down_1: 1119498889
+      employee_06_drink_coffee_up_0: -786934374
+      employee_06_drink_coffee_up_1: 418400725
+      employee_06_game_seated_up_0: -615428876
+      employee_06_game_seated_up_1: -1284633737
+      employee_06_game_up_0: -1714937525
+      employee_06_game_up_1: 1284389839
+      employee_06_laugh_down_0: -1449955849
+      employee_06_laugh_down_1: -1723536375
+      employee_06_phone_seated_down_0: -601173141
+      employee_06_phone_seated_down_1: 493931953
+      employee_06_play_left_0: -2087471704
+      employee_06_play_left_1: -596755760
+      employee_06_play_right_0: 1307871044
+      employee_06_play_right_1: 1506773865
+      employee_06_raise_hand_down_0: 71844674
+      employee_06_raise_hand_down_1: 508569761
+      employee_06_raise_hand_seated_down_0: 1164712890
+      employee_06_raise_hand_seated_down_1: 1719280631
+      employee_06_raise_hand_seated_up_0: 2018989243
+      employee_06_raise_hand_seated_up_1: 276047727
+      employee_06_read_papers_down_0: 1253300228
+      employee_06_read_papers_down_1: 786941846
+      employee_06_read_seated_up_0: -219174493
+      employee_06_read_seated_up_1: 205341742
+      employee_06_rps_down_0: -1715020508
+      employee_06_rps_down_1: 708795871
+      employee_06_run_down_0: 243270344
+      employee_06_run_down_1: 535721147
+      employee_06_run_down_2: 601738000
+      employee_06_run_down_3: -1960889808
+      employee_06_run_left_0: 809254928
+      employee_06_run_left_1: 1933130910
+      employee_06_run_left_2: -661892667
+      employee_06_run_left_3: -1619287567
+      employee_06_run_right_0: 893286793
+      employee_06_run_right_1: -151072928
+      employee_06_run_right_2: -2116690889
+      employee_06_run_right_3: 2092648357
+      employee_06_run_up_0: 389524704
+      employee_06_run_up_1: -1522270158
+      employee_06_run_up_2: 1289113409
+      employee_06_run_up_3: 1155385340
+      employee_06_sit_down_0: 549901627
+      employee_06_sit_down_1: 856021445
+      employee_06_sit_left_0: 63997436
+      employee_06_sit_left_1: 1680072284
+      employee_06_sit_right_0: -1351689034
+      employee_06_sit_right_1: -209385484
+      employee_06_sit_up_0: 1890203191
+      employee_06_sit_up_1: 620705250
+      employee_06_sleep_down_0: -812897302
+      employee_06_sleep_down_1: -723092411
+      employee_06_sleep_up_0: -450893293
+      employee_06_sleep_up_1: -83623513
+      employee_06_stand_down_0: 856831843
+      employee_06_stand_down_1: -1838486392
+      employee_06_stand_left_0: 1480758670
+      employee_06_stand_left_1: -1276769610
+      employee_06_stand_right_0: 2056086955
+      employee_06_stand_right_1: -1235456685
+      employee_06_stand_up_0: -541914542
+      employee_06_stand_up_1: -255530244
+      employee_06_stretch_down_0: -1599339868
+      employee_06_stretch_down_1: 770575537
+      employee_06_sulk_down_0: -1950737927
+      employee_06_sulk_down_1: 1444984133
+      employee_06_talk_down_0: 1296305644
+      employee_06_talk_down_1: 309502031
+      employee_06_talk_left_0: 563832280
+      employee_06_talk_left_1: -2101990632
+      employee_06_talk_right_0: -85050034
+      employee_06_talk_right_1: -158973843
+      employee_06_talk_up_0: -1481499985
+      employee_06_talk_up_1: -166097518
+      employee_06_type_down_0: -516832526
+      employee_06_type_down_1: 1112078230
+      employee_06_type_down_2: -488055831
+      employee_06_type_down_3: 1125777426
+      employee_06_type_up_0: 1856062592
+      employee_06_type_up_1: -809532114
+      employee_06_type_up_2: -802296954
+      employee_06_type_up_3: 641579585
+      employee_06_use_up_0: -2008303989
+      employee_06_use_up_1: -1860789317
+      employee_06_wait_down_0: 1813049592
+      employee_06_wait_down_1: -491119894
+      employee_06_wait_up_0: 1514714055
+      employee_06_wait_up_1: -704486736
+      employee_06_walk_coffee_down_0: -491992176
+      employee_06_walk_coffee_down_1: 260081943
+      employee_06_walk_coffee_down_2: 1976933351
+      employee_06_walk_coffee_down_3: 1236766752
+      employee_06_walk_coffee_left_0: 1349848110
+      employee_06_walk_coffee_left_1: 458322876
+      employee_06_walk_coffee_left_2: -1689715200
+      employee_06_walk_coffee_left_3: -912952820
+      employee_06_walk_coffee_right_0: 1120787998
+      employee_06_walk_coffee_right_1: 2039397035
+      employee_06_walk_coffee_right_2: 1063330745
+      employee_06_walk_coffee_right_3: -481393872
+      employee_06_walk_coffee_up_0: 414580307
+      employee_06_walk_coffee_up_1: -229060877
+      employee_06_walk_coffee_up_2: 482960884
+      employee_06_walk_coffee_up_3: -254691405
+      employee_06_walk_down_0: -1516325433
+      employee_06_walk_down_1: -617739872
+      employee_06_walk_down_2: -2132059765
+      employee_06_walk_down_3: 1922061775
+      employee_06_walk_left_0: 155196306
+      employee_06_walk_left_1: -1431540018
+      employee_06_walk_left_2: -188740506
+      employee_06_walk_left_3: 1605958377
+      employee_06_walk_papers_down_0: 1469878351
+      employee_06_walk_papers_down_1: -798993154
+      employee_06_walk_papers_down_2: 2028645364
+      employee_06_walk_papers_down_3: 781136738
+      employee_06_walk_papers_left_0: 259950517
+      employee_06_walk_papers_left_1: 1554939117
+      employee_06_walk_papers_left_2: -1471964415
+      employee_06_walk_papers_left_3: -1313438655
+      employee_06_walk_papers_right_0: -1009522656
+      employee_06_walk_papers_right_1: -325572454
+      employee_06_walk_papers_right_2: -718122132
+      employee_06_walk_papers_right_3: 2140889914
+      employee_06_walk_papers_up_0: -2010567870
+      employee_06_walk_papers_up_1: -804386747
+      employee_06_walk_papers_up_2: 1144799408
+      employee_06_walk_papers_up_3: 1181365479
+      employee_06_walk_right_0: 972166368
+      employee_06_walk_right_1: -2052463618
+      employee_06_walk_right_2: -650362302
+      employee_06_walk_right_3: 1422576456
+      employee_06_walk_up_0: -1425028407
+      employee_06_walk_up_1: 495186516
+      employee_06_walk_up_2: 1860094279
+      employee_06_walk_up_3: -709823750
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,76 @@
+# MA-POCA cho "VÄƒn PhÃ²ng TÃ¡c NhÃ¢n" â€“ cáº¥u hÃ¬nh 3 (cÃ³ blackboard)
+# Cháº¡y:  .venv\Scripts\mlagents-learn ML/config/poca_full.yaml --run-id=office_full
+behaviors:
+  OfficeWorker:
+    trainer_type: poca
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 10240
+      learning_rate: 0.0003
+      beta: 0.01
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    keep_checkpoints: 30
+    checkpoint_interval: 50000
+    max_steps: 1500000
+    time_horizon: 128
+    summary_freq: 10000
+
+# Curriculum (Má»¥c 6.4): 2 nhÃ¢n viÃªn, chá»‰ Code, khÃ´ng sá»± kiá»‡n â†’ 4 nhÃ¢n viÃªn, Ä‘á»§ loáº¡i ticket â†’ 6 nhÃ¢n viÃªn, sá»± kiá»‡n + ticket lá»›n
+environment_parameters:
+  comm: 1
+  employee_count:
+    curriculum:
+      - name: Lesson1_2NV
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.15 }
+        value: 2
+      - name: Lesson2_4NV
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.4 }
+        value: 4
+      - name: Lesson3_6NV
+        value: 6
+  ticket_types:
+    curriculum:
+      - name: OnlyCode
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.15 }
+        value: 1
+      - name: AllTypes
+        value: 3
+  events:
+    curriculum:
+      - name: NoEvents
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.4 }
+        value: 0
+      - name: Events
+        value: 1
+  big_tickets:
+    curriculum:
+      - name: NoBig
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.4 }
+        value: 0
+      - name: Big
+        value: 1
+
+env_settings:
+  env_path: Builds/Train/MASGame.exe
+  env_args: ["-train", "-offices", "10"]
+  num_envs: 1
+  base_port: 5305
+
+engine_settings:
+  time_scale: 20
+  target_frame_rate: -1
+  no_graphics: true
+
+checkpoint_settings:
+  results_dir: ML/results

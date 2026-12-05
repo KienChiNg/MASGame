@@ -1,0 +1,1194 @@
+{
+ "items": [
+  {
+   "path": "Furniture/desk_wood_v0.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_wood_v1.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_wood_v2.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_wood_v3.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_wood_v4.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_wood_v5.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_white_v0.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_white_v1.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_white_v2.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_white_v3.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_white_v4.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_white_v5.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_dark_v0.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_dark_v1.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_dark_v2.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_dark_v3.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_dark_v4.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_dark_v5.png",
+   "w": 34,
+   "h": 35,
+   "ax": 17,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/desk_back_wood_v0.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_wood_v1.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_wood_v2.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_wood_v3.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_white_v0.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_white_v1.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_white_v2.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_white_v3.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_dark_v0.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_dark_v1.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_dark_v2.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/desk_back_dark_v3.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/office_chair_front_black.png",
+   "w": 16,
+   "h": 25,
+   "ax": 8,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/office_chair_front_blue.png",
+   "w": 16,
+   "h": 25,
+   "ax": 8,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/office_chair_front_red.png",
+   "w": 16,
+   "h": 25,
+   "ax": 8,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/office_chair_front_green.png",
+   "w": 16,
+   "h": 25,
+   "ax": 8,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/office_chair_front_gray.png",
+   "w": 16,
+   "h": 25,
+   "ax": 8,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/office_chair_black.png",
+   "w": 14,
+   "h": 14,
+   "ax": 7,
+   "ay": 13
+  },
+  {
+   "path": "Furniture/office_chair_black_front.png",
+   "w": 10,
+   "h": 10,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Furniture/office_chair_blue.png",
+   "w": 14,
+   "h": 14,
+   "ax": 7,
+   "ay": 13
+  },
+  {
+   "path": "Furniture/office_chair_blue_front.png",
+   "w": 10,
+   "h": 10,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Furniture/office_chair_red.png",
+   "w": 14,
+   "h": 14,
+   "ax": 7,
+   "ay": 13
+  },
+  {
+   "path": "Furniture/office_chair_red_front.png",
+   "w": 10,
+   "h": 10,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Furniture/office_chair_green.png",
+   "w": 14,
+   "h": 14,
+   "ax": 7,
+   "ay": 13
+  },
+  {
+   "path": "Furniture/office_chair_green_front.png",
+   "w": 10,
+   "h": 10,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Furniture/office_chair_gray.png",
+   "w": 14,
+   "h": 14,
+   "ax": 7,
+   "ay": 13
+  },
+  {
+   "path": "Furniture/office_chair_gray_front.png",
+   "w": 10,
+   "h": 10,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Furniture/bookshelf_v0.png",
+   "w": 34,
+   "h": 40,
+   "ax": 17,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/bookshelf_v1.png",
+   "w": 34,
+   "h": 40,
+   "ax": 17,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/bookshelf_v2.png",
+   "w": 34,
+   "h": 40,
+   "ax": 17,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/bookshelf_v3.png",
+   "w": 34,
+   "h": 40,
+   "ax": 17,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/filing_cabinet.png",
+   "w": 16,
+   "h": 25,
+   "ax": 8,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/printer.png",
+   "w": 18,
+   "h": 29,
+   "ax": 9,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/trash_bin.png",
+   "w": 12,
+   "h": 13,
+   "ax": 6,
+   "ay": 12
+  },
+  {
+   "path": "Furniture/plant_small_fern_v0.png",
+   "w": 21,
+   "h": 23,
+   "ax": 10,
+   "ay": 22
+  },
+  {
+   "path": "Furniture/plant_small_fern_v1.png",
+   "w": 21,
+   "h": 23,
+   "ax": 10,
+   "ay": 22
+  },
+  {
+   "path": "Furniture/plant_small_fern_v2.png",
+   "w": 21,
+   "h": 23,
+   "ax": 10,
+   "ay": 22
+  },
+  {
+   "path": "Furniture/plant_small_succulent_v0.png",
+   "w": 13,
+   "h": 15,
+   "ax": 6,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/plant_small_succulent_v1.png",
+   "w": 13,
+   "h": 15,
+   "ax": 6,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/plant_small_succulent_v2.png",
+   "w": 13,
+   "h": 15,
+   "ax": 6,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/plant_small_flower_v0.png",
+   "w": 15,
+   "h": 18,
+   "ax": 7,
+   "ay": 17
+  },
+  {
+   "path": "Furniture/plant_small_flower_v1.png",
+   "w": 15,
+   "h": 18,
+   "ax": 7,
+   "ay": 17
+  },
+  {
+   "path": "Furniture/plant_small_flower_v2.png",
+   "w": 15,
+   "h": 18,
+   "ax": 7,
+   "ay": 17
+  },
+  {
+   "path": "Furniture/plant_tall_palm_v0.png",
+   "w": 28,
+   "h": 41,
+   "ax": 14,
+   "ay": 40
+  },
+  {
+   "path": "Furniture/plant_tall_palm_v1.png",
+   "w": 28,
+   "h": 41,
+   "ax": 14,
+   "ay": 40
+  },
+  {
+   "path": "Furniture/plant_tall_palm_v2.png",
+   "w": 28,
+   "h": 41,
+   "ax": 14,
+   "ay": 40
+  },
+  {
+   "path": "Furniture/plant_tall_ficus_v0.png",
+   "w": 18,
+   "h": 35,
+   "ax": 9,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/plant_tall_ficus_v1.png",
+   "w": 19,
+   "h": 35,
+   "ax": 9,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/plant_tall_ficus_v2.png",
+   "w": 19,
+   "h": 36,
+   "ax": 10,
+   "ay": 35
+  },
+  {
+   "path": "Furniture/plant_tall_monstera_v0.png",
+   "w": 27,
+   "h": 40,
+   "ax": 13,
+   "ay": 39
+  },
+  {
+   "path": "Furniture/plant_tall_monstera_v1.png",
+   "w": 27,
+   "h": 40,
+   "ax": 13,
+   "ay": 39
+  },
+  {
+   "path": "Furniture/plant_tall_monstera_v2.png",
+   "w": 27,
+   "h": 40,
+   "ax": 13,
+   "ay": 39
+  },
+  {
+   "path": "Furniture/plant_tall_bonsai_v0.png",
+   "w": 18,
+   "h": 32,
+   "ax": 9,
+   "ay": 31
+  },
+  {
+   "path": "Furniture/plant_tall_bonsai_v1.png",
+   "w": 19,
+   "h": 31,
+   "ax": 10,
+   "ay": 30
+  },
+  {
+   "path": "Furniture/plant_tall_bonsai_v2.png",
+   "w": 18,
+   "h": 31,
+   "ax": 9,
+   "ay": 30
+  },
+  {
+   "path": "Furniture/glass_partition_h.png",
+   "w": 16,
+   "h": 35,
+   "ax": 8,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/glass_partition_v.png",
+   "w": 10,
+   "h": 32,
+   "ax": 4,
+   "ay": 32
+  },
+  {
+   "path": "Furniture/glass_partition_end.png",
+   "w": 10,
+   "h": 36,
+   "ax": 5,
+   "ay": 35
+  },
+  {
+   "path": "Furniture/binder_shelf_v0.png",
+   "w": 18,
+   "h": 40,
+   "ax": 9,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/binder_shelf_v1.png",
+   "w": 18,
+   "h": 40,
+   "ax": 9,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/binder_shelf_v2.png",
+   "w": 18,
+   "h": 40,
+   "ax": 9,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/binder_shelf_v3.png",
+   "w": 18,
+   "h": 40,
+   "ax": 9,
+   "ay": 38
+  },
+  {
+   "path": "Furniture/meeting_table_v0.png",
+   "w": 50,
+   "h": 38,
+   "ax": 25,
+   "ay": 37
+  },
+  {
+   "path": "Furniture/meeting_table_v1.png",
+   "w": 50,
+   "h": 38,
+   "ax": 25,
+   "ay": 37
+  },
+  {
+   "path": "Furniture/stool.png",
+   "w": 12,
+   "h": 15,
+   "ax": 6,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/floor_lamp.png",
+   "w": 14,
+   "h": 41,
+   "ax": 7,
+   "ay": 41
+  },
+  {
+   "path": "Furniture/water_cooler.png",
+   "w": 15,
+   "h": 37,
+   "ax": 7,
+   "ay": 36
+  },
+  {
+   "path": "Furniture/whiteboard.png",
+   "w": 47,
+   "h": 23,
+   "ax": 23,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/window.png",
+   "w": 32,
+   "h": 24,
+   "ax": 16,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/clock.png",
+   "w": 16,
+   "h": 15,
+   "ax": 8,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/poster_code.png",
+   "w": 15,
+   "h": 19,
+   "ax": 7,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/poster_coffee.png",
+   "w": 15,
+   "h": 19,
+   "ax": 7,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/poster_rocket.png",
+   "w": 15,
+   "h": 19,
+   "ax": 7,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/poster_cat.png",
+   "w": 15,
+   "h": 19,
+   "ax": 7,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/poster_bug.png",
+   "w": 15,
+   "h": 19,
+   "ax": 7,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/poster_ship_it.png",
+   "w": 15,
+   "h": 19,
+   "ax": 7,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/painting_v0.png",
+   "w": 29,
+   "h": 20,
+   "ax": 14,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/painting_v1.png",
+   "w": 29,
+   "h": 20,
+   "ax": 14,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/tv.png",
+   "w": 33,
+   "h": 21,
+   "ax": 16,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/light_switch_on.png",
+   "w": 7,
+   "h": 9,
+   "ax": 3,
+   "ay": 20
+  },
+  {
+   "path": "Furniture/light_switch_off.png",
+   "w": 7,
+   "h": 9,
+   "ax": 3,
+   "ay": 20
+  },
+  {
+   "path": "Furniture/elevator_s0.png",
+   "w": 34,
+   "h": 30,
+   "ax": 17,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/elevator_s1.png",
+   "w": 34,
+   "h": 30,
+   "ax": 17,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/elevator_s2.png",
+   "w": 34,
+   "h": 30,
+   "ax": 17,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/elevator_s3.png",
+   "w": 34,
+   "h": 30,
+   "ax": 17,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/elevator_s4.png",
+   "w": 34,
+   "h": 30,
+   "ax": 17,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/door_frame.png",
+   "w": 38,
+   "h": 32,
+   "ax": 19,
+   "ay": 31
+  },
+  {
+   "path": "Furniture/mirror.png",
+   "w": 15,
+   "h": 17,
+   "ax": 7,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/shelf_wall_v0.png",
+   "w": 32,
+   "h": 25,
+   "ax": 16,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/shelf_wall_v1.png",
+   "w": 32,
+   "h": 25,
+   "ax": 16,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/shelf_wall_v2.png",
+   "w": 32,
+   "h": 25,
+   "ax": 16,
+   "ay": 29
+  },
+  {
+   "path": "Furniture/counter_plain.png",
+   "w": 16,
+   "h": 21,
+   "ax": 8,
+   "ay": 20
+  },
+  {
+   "path": "Furniture/counter_drawers.png",
+   "w": 16,
+   "h": 21,
+   "ax": 8,
+   "ay": 20
+  },
+  {
+   "path": "Furniture/counter_sink.png",
+   "w": 16,
+   "h": 25,
+   "ax": 8,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/coffee_machine_s0.png",
+   "w": 16,
+   "h": 35,
+   "ax": 8,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/coffee_machine_s1.png",
+   "w": 16,
+   "h": 35,
+   "ax": 8,
+   "ay": 34
+  },
+  {
+   "path": "Furniture/microwave.png",
+   "w": 16,
+   "h": 29,
+   "ax": 8,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/fridge.png",
+   "w": 18,
+   "h": 41,
+   "ax": 9,
+   "ay": 40
+  },
+  {
+   "path": "Furniture/vending_machine.png",
+   "w": 18,
+   "h": 41,
+   "ax": 9,
+   "ay": 40
+  },
+  {
+   "path": "Furniture/cafe_table.png",
+   "w": 16,
+   "h": 18,
+   "ax": 8,
+   "ay": 17
+  },
+  {
+   "path": "Furniture/cafe_chair_up.png",
+   "w": 12,
+   "h": 13,
+   "ax": 6,
+   "ay": 12
+  },
+  {
+   "path": "Furniture/cafe_chair_up_front.png",
+   "w": 12,
+   "h": 10,
+   "ax": 6,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/cafe_chair_down.png",
+   "w": 12,
+   "h": 24,
+   "ax": 6,
+   "ay": 23
+  },
+  {
+   "path": "Furniture/cafe_chair_left.png",
+   "w": 12,
+   "h": 24,
+   "ax": 6,
+   "ay": 23
+  },
+  {
+   "path": "Furniture/cafe_chair_right.png",
+   "w": 12,
+   "h": 24,
+   "ax": 6,
+   "ay": 23
+  },
+  {
+   "path": "Furniture/sofa_down.png",
+   "w": 50,
+   "h": 29,
+   "ax": 25,
+   "ay": 28
+  },
+  {
+   "path": "Furniture/sofa_up.png",
+   "w": 50,
+   "h": 25,
+   "ax": 25,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/sofa_up_front.png",
+   "w": 50,
+   "h": 17,
+   "ax": 25,
+   "ay": 16
+  },
+  {
+   "path": "Furniture/armchair_up.png",
+   "w": 18,
+   "h": 24,
+   "ax": 9,
+   "ay": 23
+  },
+  {
+   "path": "Furniture/armchair_up_front.png",
+   "w": 18,
+   "h": 17,
+   "ax": 9,
+   "ay": 16
+  },
+  {
+   "path": "Furniture/armchair_down.png",
+   "w": 18,
+   "h": 28,
+   "ax": 9,
+   "ay": 27
+  },
+  {
+   "path": "Furniture/armchair_left.png",
+   "w": 18,
+   "h": 28,
+   "ax": 9,
+   "ay": 27
+  },
+  {
+   "path": "Furniture/armchair_right.png",
+   "w": 18,
+   "h": 28,
+   "ax": 9,
+   "ay": 27
+  },
+  {
+   "path": "Furniture/coffee_table_v0.png",
+   "w": 32,
+   "h": 16,
+   "ax": 16,
+   "ay": 16
+  },
+  {
+   "path": "Furniture/coffee_table_v1.png",
+   "w": 32,
+   "h": 16,
+   "ax": 16,
+   "ay": 16
+  },
+  {
+   "path": "Furniture/pingpong_table.png",
+   "w": 50,
+   "h": 40,
+   "ax": 25,
+   "ay": 40
+  },
+  {
+   "path": "Furniture/beanbag_red.png",
+   "w": 16,
+   "h": 14,
+   "ax": 8,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/beanbag_blue.png",
+   "w": 16,
+   "h": 14,
+   "ax": 8,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/beanbag_yellow.png",
+   "w": 16,
+   "h": 14,
+   "ax": 8,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/beanbag_green.png",
+   "w": 16,
+   "h": 14,
+   "ax": 8,
+   "ay": 14
+  },
+  {
+   "path": "Furniture/arcade.png",
+   "w": 16,
+   "h": 40,
+   "ax": 8,
+   "ay": 39
+  },
+  {
+   "path": "Furniture/toilet_stall_s0.png",
+   "w": 34,
+   "h": 36,
+   "ax": 17,
+   "ay": 55
+  },
+  {
+   "path": "Furniture/toilet_stall_s0_front.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/toilet_stall_s1.png",
+   "w": 34,
+   "h": 36,
+   "ax": 17,
+   "ay": 55
+  },
+  {
+   "path": "Furniture/toilet_stall_s1_front.png",
+   "w": 34,
+   "h": 25,
+   "ax": 17,
+   "ay": 24
+  },
+  {
+   "path": "Furniture/sink.png",
+   "w": 18,
+   "h": 24,
+   "ax": 9,
+   "ay": 23
+  },
+  {
+   "path": "Furniture/reception_desk.png",
+   "w": 52,
+   "h": 33,
+   "ax": 26,
+   "ay": 32
+  },
+  {
+   "path": "Furniture/bench.png",
+   "w": 34,
+   "h": 24,
+   "ax": 17,
+   "ay": 23
+  },
+  {
+   "path": "Icons/icon_alert.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_question.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_zzz.png",
+   "w": 11,
+   "h": 9,
+   "ax": 5,
+   "ay": 9
+  },
+  {
+   "path": "Icons/icon_check.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_heart.png",
+   "w": 11,
+   "h": 10,
+   "ax": 5,
+   "ay": 10
+  },
+  {
+   "path": "Icons/icon_coffee.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_music.png",
+   "w": 11,
+   "h": 10,
+   "ax": 5,
+   "ay": 10
+  },
+  {
+   "path": "Icons/icon_idea.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_sweat.png",
+   "w": 9,
+   "h": 10,
+   "ax": 4,
+   "ay": 10
+  },
+  {
+   "path": "Icons/icon_star.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_lightning.png",
+   "w": 9,
+   "h": 11,
+   "ax": 4,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_chat.png",
+   "w": 12,
+   "h": 9,
+   "ax": 6,
+   "ay": 9
+  },
+  {
+   "path": "Icons/icon_box.png",
+   "w": 12,
+   "h": 10,
+   "ax": 6,
+   "ay": 10
+  },
+  {
+   "path": "Icons/icon_hourglass.png",
+   "w": 11,
+   "h": 13,
+   "ax": 5,
+   "ay": 13
+  },
+  {
+   "path": "Icons/icon_hourglass_flip.png",
+   "w": 13,
+   "h": 11,
+   "ax": 6,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_cobweb.png",
+   "w": 14,
+   "h": 14,
+   "ax": 7,
+   "ay": 14
+  },
+  {
+   "path": "Icons/icon_storm.png",
+   "w": 13,
+   "h": 13,
+   "ax": 6,
+   "ay": 13
+  },
+  {
+   "path": "Icons/icon_wave.png",
+   "w": 11,
+   "h": 10,
+   "ax": 5,
+   "ay": 10
+  },
+  {
+   "path": "Icons/icon_coin.png",
+   "w": 10,
+   "h": 10,
+   "ax": 5,
+   "ay": 10
+  },
+  {
+   "path": "Icons/icon_sparkle.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_trophy.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_hand_rock.png",
+   "w": 12,
+   "h": 9,
+   "ax": 6,
+   "ay": 9
+  },
+  {
+   "path": "Icons/icon_hand_paper.png",
+   "w": 11,
+   "h": 11,
+   "ax": 5,
+   "ay": 11
+  },
+  {
+   "path": "Icons/icon_hand_scissors.png",
+   "w": 11,
+   "h": 10,
+   "ax": 5,
+   "ay": 10
+  }
+ ]
+}

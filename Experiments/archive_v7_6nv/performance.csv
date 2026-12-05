@@ -1,0 +1,9 @@
+config,config_name,agents,offices,avg_fps,avg_frame_ms,decisions,ms_per_decision,model
+1,FSM,4,1,861.6,1.16,13,0.0761,-
+1,FSM,8,2,802.2,1.25,26,0.0138,-
+1,FSM,16,4,647.1,1.55,52,0.0111,-
+1,FSM,32,8,484.2,2.07,104,0.0098,-
+3,MAPOCA_Full,4,1,852.1,1.17,21,0.6095,onnx
+3,MAPOCA_Full,8,2,799.0,1.25,36,0.4304,onnx
+3,MAPOCA_Full,16,4,639.6,1.56,65,0.3065,onnx
+3,MAPOCA_Full,32,8,473.0,2.11,156,0.2056,onnx

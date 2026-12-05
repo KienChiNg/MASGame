@@ -1,0 +1,311 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6596a7d1e5db3e34e90199583b74dde9, type: 3}
+  m_Name: employee_05
+  m_EditorClassIdentifier: Assembly-CSharp::MASGame.CharacterSpriteSet
+  rows:
+  - name: stand_down
+    frameSeconds: 0.65
+    frames:
+    - {fileID: 300353672, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 100763278, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: stand_left
+    frameSeconds: 0.65
+    frames:
+    - {fileID: -1618057377, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 767083753, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: stand_right
+    frameSeconds: 0.65
+    frames:
+    - {fileID: -1680877408, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1787147046, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: stand_up
+    frameSeconds: 0.65
+    frames:
+    - {fileID: 706750517, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 403114956, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_down
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -293241892, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 272382610, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1376621746, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -278990495, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_left
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -1674138856, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1645997605, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 316631174, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1439832355, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_right
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 1851013718, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1656743381, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 2047050814, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1906059637, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_up
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -758968497, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1727823838, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1262415610, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1818598677, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: run_down
+    frameSeconds: 0.095
+    frames:
+    - {fileID: 906102804, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1263415297, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1389237585, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 970532640, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: run_left
+    frameSeconds: 0.095
+    frames:
+    - {fileID: 1114044477, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1675472753, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 730582996, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -230091578, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: run_right
+    frameSeconds: 0.095
+    frames:
+    - {fileID: 1586702934, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1623735447, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1262117483, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -2113474147, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: run_up
+    frameSeconds: 0.095
+    frames:
+    - {fileID: -651056947, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1746432926, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -2090603001, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1091204328, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_coffee_down
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 137614851, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -635185498, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1497506727, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -754679319, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_coffee_left
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 1414328681, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 865344040, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1635351960, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -293628494, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_coffee_right
+    frameSeconds: 0.14
+    frames:
+    - {fileID: 2098894545, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1452259991, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -747884185, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1066125911, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_coffee_up
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -362096269, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 237902400, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 2140675423, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1853899912, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_papers_down
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -511114240, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 264542299, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 702398537, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 2026890798, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_papers_left
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -638456396, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -919258764, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1579697781, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -513151254, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_papers_right
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -2109326402, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -995742578, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1140165656, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1395834918, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: walk_papers_up
+    frameSeconds: 0.14
+    frames:
+    - {fileID: -523545979, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1031381819, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -308563492, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 2084451489, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: sit_down
+    frameSeconds: 0.8
+    frames:
+    - {fileID: 1982709128, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1611847990, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: sit_left
+    frameSeconds: 0.8
+    frames:
+    - {fileID: 1725834391, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -62795589, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: sit_right
+    frameSeconds: 0.8
+    frames:
+    - {fileID: -849503894, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -875266612, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: sit_up
+    frameSeconds: 0.8
+    frames:
+    - {fileID: 1096682542, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1640921689, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: talk_down
+    frameSeconds: 0.28
+    frames:
+    - {fileID: 1826340977, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1901740807, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: talk_left
+    frameSeconds: 0.28
+    frames:
+    - {fileID: -1345434651, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 545675022, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: talk_right
+    frameSeconds: 0.28
+    frames:
+    - {fileID: -2100294083, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -157660900, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: talk_up
+    frameSeconds: 0.28
+    frames:
+    - {fileID: 487859687, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 2059267262, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: type_up
+    frameSeconds: 0.12
+    frames:
+    - {fileID: 1581398526, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 545341396, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1580937087, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 355939789, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: type_down
+    frameSeconds: 0.12
+    frames:
+    - {fileID: -832553515, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1331348991, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 4696236, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1951029156, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: sleep_up
+    frameSeconds: 1
+    frames:
+    - {fileID: -1847484802, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1996440786, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: sleep_down
+    frameSeconds: 1
+    frames:
+    - {fileID: 1660498906, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -593489862, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: wait_up
+    frameSeconds: 0.48
+    frames:
+    - {fileID: -888289886, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1455546137, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: wait_down
+    frameSeconds: 0.48
+    frames:
+    - {fileID: -915995959, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1771936268, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: raise_hand_down
+    frameSeconds: 0.32
+    frames:
+    - {fileID: 1977859114, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1112390565, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: raise_hand_seated_up
+    frameSeconds: 0.32
+    frames:
+    - {fileID: -726270470, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1901758930, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: raise_hand_seated_down
+    frameSeconds: 0.32
+    frames:
+    - {fileID: 47772706, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1612998439, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: drink_coffee_down
+    frameSeconds: 0.7
+    frames:
+    - {fileID: -2040766643, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 221549816, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: drink_coffee_up
+    frameSeconds: 0.7
+    frames:
+    - {fileID: -521057381, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -1786719274, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: use_up
+    frameSeconds: 0.38
+    frames:
+    - {fileID: -709025119, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -541823031, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: read_papers_down
+    frameSeconds: 1.1
+    frames:
+    - {fileID: -859806570, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1634671890, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: read_seated_up
+    frameSeconds: 1.1
+    frames:
+    - {fileID: 579318078, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -729748036, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: stretch_down
+    frameSeconds: 0.8
+    frames:
+    - {fileID: -1316870428, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -255377083, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: play_left
+    frameSeconds: 0.2
+    frames:
+    - {fileID: -1282101329, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 2092886829, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: play_right
+    frameSeconds: 0.2
+    frames:
+    - {fileID: 1707852879, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 836208004, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: game_seated_up
+    frameSeconds: 0.15
+    frames:
+    - {fileID: -1631900715, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -354135459, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: game_up
+    frameSeconds: 0.15
+    frames:
+    - {fileID: 477882666, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 749803079, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: phone_seated_down
+    frameSeconds: 0.8
+    frames:
+    - {fileID: -1026245134, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -240384720, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: cheer_down
+    frameSeconds: 0.26
+    frames:
+    - {fileID: 1016321775, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: -23347636, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: laugh_down
+    frameSeconds: 0.19
+    frames:
+    - {fileID: 1475694336, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1340678082, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: sulk_down
+    frameSeconds: 1.3
+    frames:
+    - {fileID: 1646905732, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 344064350, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+  - name: rps_down
+    frameSeconds: 0.3
+    frames:
+    - {fileID: -858694935, guid: edbb711aa1029f640be2018b6837d883, type: 3}
+    - {fileID: 1298626702, guid: edbb711aa1029f640be2018b6837d883, type: 3}

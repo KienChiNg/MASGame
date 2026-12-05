@@ -1,0 +1,50 @@
+# Tinh chinh (fine-tune) giai doan 2 cho cau hinh 2 - xem Muc 6.5 (v10).
+# Khoi tao tu office_nocomm_v9b (3M buoc), chay tiep 1.5M buoc o bai hoc cuoi (8 NV, du loai viec, su kien, ticket lon)
+# voi learning rate thap hon. Ca hai cau hinh duoc tinh chinh giong nhau de so sanh cong bang.
+# Chay:  .venv\Scripts\mlagents-learn ML/config/poca_nocomm_ft.yaml --run-id=office_nocomm_v10 --initialize-from=office_nocomm_v9b
+behaviors:
+  OfficeWorker:
+    trainer_type: poca
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 20480
+      learning_rate: 0.0001
+      beta: 0.01
+      epsilon: 0.15
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    keep_checkpoints: 12
+    checkpoint_interval: 250000
+    max_steps: 1500000
+    time_horizon: 128
+    summary_freq: 10000
+
+environment_parameters:
+  comm: 0
+  employee_count: 8
+  ticket_types: 4
+  events: 1
+  big_tickets: 1
+
+env_settings:
+  env_path: Builds/Train/MASGame.exe
+  env_args: ["-train", "-offices", "8"]
+  num_envs: 1
+  base_port: 5205
+
+engine_settings:
+  time_scale: 20
+  target_frame_rate: -1
+  no_graphics: true
+
+checkpoint_settings:
+  results_dir: ML/results

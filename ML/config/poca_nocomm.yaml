@@ -1,0 +1,81 @@
+# MA-POCA cho "Van Phong Tac Nhan" - cau hinh 2 (khong giao tiep)
+# Chay:  .venv\Scripts\mlagents-learn ML/config/poca_nocomm.yaml --run-id=office_nocomm_v9
+# Phien ban 8 nhan vien + loai viec "Gap khach" (quan sat 121 chieu, nhanh hanh dong [8, 5, 7]).
+behaviors:
+  OfficeWorker:
+    trainer_type: poca
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 10240
+      learning_rate: 0.0003
+      beta: 0.01
+      epsilon: 0.2
+      lambd: 0.95
+      num_epoch: 3
+      learning_rate_schedule: linear
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    keep_checkpoints: 12
+    checkpoint_interval: 250000
+    max_steps: 3000000
+    time_horizon: 128
+    summary_freq: 10000
+
+# Curriculum (Muc 6.4): 2 nhan vien, chi Code, khong su kien -> 4 nhan vien, du loai viec (ca Gap khach)
+# -> 6 nhan vien, su kien + ticket lon -> 8 nhan vien.
+environment_parameters:
+  comm: 0
+  employee_count:
+    curriculum:
+      - name: Lesson1_2NV
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.1 }
+        value: 2
+      - name: Lesson2_4NV
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.25 }
+        value: 4
+      - name: Lesson3_6NV
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.4 }
+        value: 6
+      - name: Lesson4_8NV
+        value: 8
+  ticket_types:
+    curriculum:
+      - name: OnlyCode
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.1 }
+        value: 1
+      - name: AllTypes
+        value: 4
+  events:
+    curriculum:
+      - name: NoEvents
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.25 }
+        value: 0
+      - name: Events
+        value: 1
+  big_tickets:
+    curriculum:
+      - name: NoBig
+        completion_criteria: { measure: progress, behavior: OfficeWorker, threshold: 0.25 }
+        value: 0
+      - name: Big
+        value: 1
+
+env_settings:
+  env_path: Builds/Train/MASGame.exe
+  env_args: ["-train", "-offices", "8"]
+  num_envs: 1
+  base_port: 5105
+
+engine_settings:
+  time_scale: 20
+  target_frame_rate: -1
+  no_graphics: true
+
+checkpoint_settings:
+  results_dir: ML/results

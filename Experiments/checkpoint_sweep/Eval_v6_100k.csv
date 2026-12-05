@@ -1,0 +1,11 @@
+run,config,config_name,day,employees,spawned,completed_on_time,completed_late,overdue,on_time_pct,avg_wait_h,workload_std,help_requests,help_joins,help_completions,conflicts,avg_stress,bugs,reviews,events,avg_recovery_h,satisfaction,dept0,dept1
+sweep,3,MAPOCA_Full,1,6,19,5,4,6,45.45,2.326,14.177,5,28,8,0,2.29,0,0,0,0.000,0.455,5,0
+sweep,3,MAPOCA_Full,2,6,19,6,4,8,42.86,3.613,24.958,9,23,9,0,1.29,0,0,2,0.000,0.429,11,0
+sweep,3,MAPOCA_Full,3,6,17,1,5,20,4.76,4.386,17.323,4,20,6,0,0.96,0,0,1,0.603,0.048,12,0
+sweep,3,MAPOCA_Full,4,6,10,3,4,10,23.08,5.045,16.506,6,19,6,0,1.13,1,0,1,6.530,0.131,15,0
+sweep,3,MAPOCA_Full,5,6,17,2,2,19,9.52,2.361,11.266,3,13,4,0,0.40,0,0,0,0.000,0.095,17,0
+sweep,3,MAPOCA_Full,6,6,7,7,1,1,87.50,1.609,13.132,7,38,8,0,0.37,0,0,0,0.000,0.875,24,0
+sweep,3,MAPOCA_Full,7,6,14,8,1,3,72.73,1.144,18.792,7,34,9,0,0.94,0,0,2,1.140,0.727,32,0
+sweep,3,MAPOCA_Full,8,6,7,5,4,5,50.00,2.516,14.420,12,34,9,0,1.04,1,2,1,1.777,0.400,37,0
+sweep,3,MAPOCA_Full,9,6,16,10,0,1,90.91,1.484,21.575,7,38,10,0,0.62,1,0,1,0.000,0.809,47,0
+sweep,3,MAPOCA_Full,10,6,15,5,5,8,38.46,3.400,18.571,7,42,10,0,1.50,1,0,0,0.000,0.285,52,0

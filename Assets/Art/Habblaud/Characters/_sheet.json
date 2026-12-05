@@ -1,0 +1,269 @@
+{
+ "cellW": 24,
+ "cellH": 34,
+ "pivotX": 12,
+ "pivotY": 31,
+ "cols": 4,
+ "rows": [
+  {
+   "name": "stand_down",
+   "frames": 2,
+   "frameMs": 650
+  },
+  {
+   "name": "stand_left",
+   "frames": 2,
+   "frameMs": 650
+  },
+  {
+   "name": "stand_right",
+   "frames": 2,
+   "frameMs": 650
+  },
+  {
+   "name": "stand_up",
+   "frames": 2,
+   "frameMs": 650
+  },
+  {
+   "name": "walk_down",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_left",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_right",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_up",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "run_down",
+   "frames": 4,
+   "frameMs": 95
+  },
+  {
+   "name": "run_left",
+   "frames": 4,
+   "frameMs": 95
+  },
+  {
+   "name": "run_right",
+   "frames": 4,
+   "frameMs": 95
+  },
+  {
+   "name": "run_up",
+   "frames": 4,
+   "frameMs": 95
+  },
+  {
+   "name": "walk_coffee_down",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_coffee_left",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_coffee_right",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_coffee_up",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_papers_down",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_papers_left",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_papers_right",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "walk_papers_up",
+   "frames": 4,
+   "frameMs": 140
+  },
+  {
+   "name": "sit_down",
+   "frames": 2,
+   "frameMs": 800
+  },
+  {
+   "name": "sit_left",
+   "frames": 2,
+   "frameMs": 800
+  },
+  {
+   "name": "sit_right",
+   "frames": 2,
+   "frameMs": 800
+  },
+  {
+   "name": "sit_up",
+   "frames": 2,
+   "frameMs": 800
+  },
+  {
+   "name": "talk_down",
+   "frames": 2,
+   "frameMs": 280
+  },
+  {
+   "name": "talk_left",
+   "frames": 2,
+   "frameMs": 280
+  },
+  {
+   "name": "talk_right",
+   "frames": 2,
+   "frameMs": 280
+  },
+  {
+   "name": "talk_up",
+   "frames": 2,
+   "frameMs": 280
+  },
+  {
+   "name": "type_up",
+   "frames": 4,
+   "frameMs": 120
+  },
+  {
+   "name": "type_down",
+   "frames": 4,
+   "frameMs": 120
+  },
+  {
+   "name": "sleep_up",
+   "frames": 2,
+   "frameMs": 1000
+  },
+  {
+   "name": "sleep_down",
+   "frames": 2,
+   "frameMs": 1000
+  },
+  {
+   "name": "wait_up",
+   "frames": 2,
+   "frameMs": 480
+  },
+  {
+   "name": "wait_down",
+   "frames": 2,
+   "frameMs": 480
+  },
+  {
+   "name": "raise_hand_down",
+   "frames": 2,
+   "frameMs": 320
+  },
+  {
+   "name": "raise_hand_seated_up",
+   "frames": 2,
+   "frameMs": 320
+  },
+  {
+   "name": "raise_hand_seated_down",
+   "frames": 2,
+   "frameMs": 320
+  },
+  {
+   "name": "drink_coffee_down",
+   "frames": 2,
+   "frameMs": 700
+  },
+  {
+   "name": "drink_coffee_up",
+   "frames": 2,
+   "frameMs": 700
+  },
+  {
+   "name": "use_up",
+   "frames": 2,
+   "frameMs": 380
+  },
+  {
+   "name": "read_papers_down",
+   "frames": 2,
+   "frameMs": 1100
+  },
+  {
+   "name": "read_seated_up",
+   "frames": 2,
+   "frameMs": 1100
+  },
+  {
+   "name": "stretch_down",
+   "frames": 2,
+   "frameMs": 800
+  },
+  {
+   "name": "play_left",
+   "frames": 2,
+   "frameMs": 200
+  },
+  {
+   "name": "play_right",
+   "frames": 2,
+   "frameMs": 200
+  },
+  {
+   "name": "game_seated_up",
+   "frames": 2,
+   "frameMs": 150
+  },
+  {
+   "name": "game_up",
+   "frames": 2,
+   "frameMs": 150
+  },
+  {
+   "name": "phone_seated_down",
+   "frames": 2,
+   "frameMs": 800
+  },
+  {
+   "name": "cheer_down",
+   "frames": 2,
+   "frameMs": 260
+  },
+  {
+   "name": "laugh_down",
+   "frames": 2,
+   "frameMs": 190
+  },
+  {
+   "name": "sulk_down",
+   "frames": 2,
+   "frameMs": 1300
+  },
+  {
+   "name": "rps_down",
+   "frames": 2,
+   "frameMs": 300
+  }
+ ]
+}
