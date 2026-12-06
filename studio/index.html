@@ -47,12 +47,12 @@ const fail = m => { load.style.display = "flex"; document.getElementById("status
 canvas.addEventListener("contextmenu", e => e.preventDefault());
 canvas.addEventListener("wheel", e => e.preventDefault(), { passive: false });
 const s = document.createElement("script");
-s.src = "Build/1392a52dafe733500e1002b3d68c1de8.loader.js";
+s.src = "Build/5003fc890fe6ae29cdbddf4fbd8e3630.loader.js";
 s.onerror = () => fail("Không tải được tệp của game. Hãy tải lại trang.");
 s.onload = () => createUnityInstance(canvas, {
-  dataUrl: "Build/07932bfcd016409f5fb4a6c8fd53c23b.data.unityweb",
+  dataUrl: "Build/5fc4e99bbc2cba78265216fb37714958.data.unityweb",
   frameworkUrl: "Build/68ce55b8b731171e26e25005508d28fe.framework.js.unityweb",
-  codeUrl: "Build/6a820228cdb7d82ed0a9a27dd40c49d5.wasm.unityweb",
+  codeUrl: "Build/67a77ab337d8714521b84be8b9fbc790.wasm.unityweb",
   streamingAssetsUrl: "StreamingAssets",
   companyName: "Pixel Studio",
   productName: "Studio Dat Hang",
