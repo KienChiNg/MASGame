@@ -19,17 +19,25 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; o
 .load p.error { color: #ff6b6b; white-space: pre-wrap; }
 #ask { position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); width: min(820px, 70vw); display: none; gap: 8px; z-index: 5; }
 #ask input { flex: 1; font: 20px "Segoe UI", system-ui, sans-serif; padding: 10px 14px; border-radius: 8px; border: 2px solid #2f7fd1; background: #fff; color: #1a1f29; outline: none; }
+#rotate { display: none; position: fixed; inset: 0; z-index: 20; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px; text-align: center; background: #141a2a; }
+#rotate .phone { width: 46px; height: 80px; border: 4px solid #f2a33a; border-radius: 9px; animation: turn 1.8s ease-in-out infinite; }
+#rotate p { margin: 0; font-size: 20px; max-width: 320px; }
+#rotate small { color: #9aa4b8; font-size: 15px; }
+@keyframes turn { 0%, 25% { transform: rotate(0); } 60%, 100% { transform: rotate(-90deg); } }
+/* Điện thoại / máy tính bảng để dọc: bắt buộc xoay ngang mới chơi được. */
+@media (orientation: portrait) and (pointer: coarse) { #rotate { display: flex; } }
 #ask button { font: 600 18px "Segoe UI", system-ui, sans-serif; padding: 0 18px; border: 0; border-radius: 8px; background: #2f7fd1; color: #fff; cursor: pointer; }
 </style>
 </head>
 <body>
 <canvas id="game" tabindex="-1"></canvas>
 <form id="ask" autocomplete="off"><input id="askText" type="text" maxlength="120" lang="vi"><button type="submit">Gửi ⏎</button></form>
+<div id="rotate" role="alert"><div class="phone"></div><p>Hãy <b>xoay ngang</b> điện thoại để chơi.</p><small>Game chỉ chơi được ở màn hình ngang.</small></div>
 <div id="load" class="load">
   <h1>Studio <span>Nhận Đơn</span></h1>
   <div class="track"><div id="bar" class="bar"></div></div>
   <p id="status">Đang tải game…</p>
-  <p>Nên chơi trên máy tính, dùng chuột và cửa sổ rộng.</p>
+  <p>Máy tính: chuột + bàn phím. Điện thoại: xoay ngang màn hình.</p>
   <p><a href="LICENSES.txt">Giấy phép đồ hoạ và phông chữ</a></p>
   <p id="error" class="error" role="alert"></p>
 </div>
@@ -39,12 +47,12 @@ const fail = m => { load.style.display = "flex"; document.getElementById("status
 canvas.addEventListener("contextmenu", e => e.preventDefault());
 canvas.addEventListener("wheel", e => e.preventDefault(), { passive: false });
 const s = document.createElement("script");
-s.src = "Build/0612e2513af25fcf795ba985a8566eff.loader.js";
+s.src = "Build/2096864849efec1f529f85e6387a4227.loader.js";
 s.onerror = () => fail("Không tải được tệp của game. Hãy tải lại trang.");
 s.onload = () => createUnityInstance(canvas, {
-  dataUrl: "Build/c0521a61fae987e93381a91fea40c96a.data.unityweb",
-  frameworkUrl: "Build/492a6d66e1ec968c33f23ea65a13f769.framework.js.unityweb",
-  codeUrl: "Build/ab9cd8e99d77acae5bae99ef1fffcfdc.wasm.unityweb",
+  dataUrl: "Build/5e8b50aded4c51c3b144665f9b309d0d.data.unityweb",
+  frameworkUrl: "Build/68ce55b8b731171e26e25005508d28fe.framework.js.unityweb",
+  codeUrl: "Build/381b1718563b0c3c728a6e207e95b135.wasm.unityweb",
   streamingAssetsUrl: "StreamingAssets",
   companyName: "Pixel Studio",
   productName: "Studio Dat Hang",
@@ -68,6 +76,15 @@ ask.addEventListener("submit", e => {
   const v = askText.value.trim();
   if (v && window.unityInstance) window.unityInstance.SendMessage("StudioGame", "OnWebText", v);
 });
+// Điện thoại: lần chạm đầu tiên thử vào toàn màn hình và khoá hướng ngang (Android hỗ trợ; iOS thì chỉ có màn nhắc xoay ở trên).
+const coarse = matchMedia("(pointer: coarse)").matches;
+const lockLandscape = () => {
+  const el = document.documentElement, req = el.requestFullscreen || el.webkitRequestFullscreen;
+  const lock = () => screen.orientation && screen.orientation.lock ? screen.orientation.lock("landscape").catch(() => {}) : null;
+  if (req && !document.fullscreenElement) { try { const r = req.call(el); if (r && r.then) r.then(lock, () => {}); else lock(); } catch (e) {} }
+  else lock();
+};
+if (coarse) { window.addEventListener("touchend", lockLandscape, { once: true }); }
 document.body.appendChild(s);
 </script>
 </body>
