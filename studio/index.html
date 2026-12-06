@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Nhận Đơn</title>
+<meta name="description" content="Đặt làm trang web với một studio có 7 nhân viên AI (hệ đa tác tử) tự chia việc. Chơi ngay trên trình duyệt.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23242e48'/><path d='M4 13V3h8v10z' fill='%23f2a33a'/><path d='M6 5h1v1H6zm3 0h1v1H9zM6 8h1v1H6zm3 0h1v1H9zm-2 3h2v2H7z' fill='%23242e48'/></svg>">
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: #141a2a; color: #e8ecf5; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; background: #141a2a; }
+.load { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center; background: #141a2a; }
+.load h1 { margin: 0; font-size: 38px; line-height: 1.2; }
+.load h1 span { color: #f2a33a; }
+.load p { margin: 0; color: #9aa4b8; max-width: 460px; }
+.load a { color: #9aa4b8; }
+.track { width: min(360px, 80vw); height: 10px; border-radius: 5px; background: #242e48; overflow: hidden; }
+.bar { width: 0; height: 100%; background: #f2a33a; }
+.load p.error { color: #ff6b6b; white-space: pre-wrap; }
+#ask { position: fixed; left: 50%; bottom: 76px; transform: translateX(-50%); width: min(820px, 70vw); display: none; gap: 8px; z-index: 5; }
+#ask input { flex: 1; font: 20px "Segoe UI", system-ui, sans-serif; padding: 10px 14px; border-radius: 8px; border: 2px solid #2f7fd1; background: #fff; color: #1a1f29; outline: none; }
+#ask button { font: 600 18px "Segoe UI", system-ui, sans-serif; padding: 0 18px; border: 0; border-radius: 8px; background: #2f7fd1; color: #fff; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="-1"></canvas>
+<form id="ask" autocomplete="off"><input id="askText" type="text" maxlength="120" lang="vi"><button type="submit">Gửi ⏎</button></form>
+<div id="load" class="load">
+  <h1>Studio <span>Nhận Đơn</span></h1>
+  <div class="track"><div id="bar" class="bar"></div></div>
+  <p id="status">Đang tải game…</p>
+  <p>Nên chơi trên máy tính, dùng chuột và cửa sổ rộng.</p>
+  <p><a href="LICENSES.txt">Giấy phép đồ hoạ và phông chữ</a></p>
+  <p id="error" class="error" role="alert"></p>
+</div>
+<script>
+const canvas = document.getElementById("game"), load = document.getElementById("load");
+const fail = m => { load.style.display = "flex"; document.getElementById("status").textContent = "Không chạy được game."; document.getElementById("error").textContent = m; };
+canvas.addEventListener("contextmenu", e => e.preventDefault());
+canvas.addEventListener("wheel", e => e.preventDefault(), { passive: false });
+const s = document.createElement("script");
+s.src = "Build/e90614c0611be41a7ae75a811ba03ff4.loader.js";
+s.onerror = () => fail("Không tải được tệp của game. Hãy tải lại trang.");
+s.onload = () => createUnityInstance(canvas, {
+  dataUrl: "Build/430172456fe6ca5faf2c2e3fac0fb17a.data.unityweb",
+  frameworkUrl: "Build/492a6d66e1ec968c33f23ea65a13f769.framework.js.unityweb",
+  codeUrl: "Build/3781baef9ae53df7c9dd408ca78b99a8.wasm.unityweb",
+  streamingAssetsUrl: "StreamingAssets",
+  companyName: "Pixel Studio",
+  productName: "Studio Dat Hang",
+  productVersion: "0.1.0",
+}, p => {
+  document.getElementById("bar").style.width = 100 * p + "%";
+  if (p >= 0.9) document.getElementById("status").textContent = "Đang khởi động…";
+}).then(u => { window.unityInstance = u; load.style.display = "none"; canvas.focus(); }, m => fail(String(m)));
+// Ô gõ HTML cho câu trả lời của khách (gõ tiếng Việt bằng bộ gõ quen thuộc), gửi về game qua SendMessage.
+const ask = document.getElementById("ask"), askText = document.getElementById("askText");
+// Đăng ký trước khi Unity chạy: phím gõ trong ô HTML không tới Unity (Unity chặn phím ở cả trang), nên gõ được bình thường.
+for (const t of ["keydown", "keyup", "keypress"]) window.addEventListener(t, e => { if (e.target === askText) e.stopImmediatePropagation(); }, true);
+window.studioShowInput = (p, l, b, w, h) => {
+  askText.value = ""; askText.placeholder = p;
+  if (w > 0) Object.assign(ask.style, { left: l * 100 + "%", bottom: b * 100 + "%", width: w * 100 + "%", height: h * 100 + "%", transform: "none" });
+  ask.style.display = "flex"; setTimeout(() => askText.focus(), 30);
+};
+window.studioHideInput = () => { ask.style.display = "none"; canvas.focus(); };
+ask.addEventListener("submit", e => {
+  e.preventDefault();
+  const v = askText.value.trim();
+  if (v && window.unityInstance) window.unityInstance.SendMessage("StudioGame", "OnWebText", v);
+});
+document.body.appendChild(s);
+</script>
+</body>
+</html>
