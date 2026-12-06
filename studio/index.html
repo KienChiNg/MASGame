@@ -37,7 +37,6 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; o
   <h1>Studio <span>Nhận Đơn</span></h1>
   <div class="track"><div id="bar" class="bar"></div></div>
   <p id="status">Đang tải game…</p>
-  <p>Máy tính: chuột + bàn phím. Điện thoại: xoay ngang màn hình.</p>
   <p><a href="LICENSES.txt">Giấy phép đồ hoạ và phông chữ</a></p>
   <p id="error" class="error" role="alert"></p>
 </div>
@@ -47,12 +46,12 @@ const fail = m => { load.style.display = "flex"; document.getElementById("status
 canvas.addEventListener("contextmenu", e => e.preventDefault());
 canvas.addEventListener("wheel", e => e.preventDefault(), { passive: false });
 const s = document.createElement("script");
-s.src = "Build/5003fc890fe6ae29cdbddf4fbd8e3630.loader.js";
+s.src = "Build/5a1625a240a4e0e8afebcadc54d35af6.loader.js";
 s.onerror = () => fail("Không tải được tệp của game. Hãy tải lại trang.");
 s.onload = () => createUnityInstance(canvas, {
-  dataUrl: "Build/5fc4e99bbc2cba78265216fb37714958.data.unityweb",
+  dataUrl: "Build/2d035c8028d05e8d6d883bfda0e3049c.data.unityweb",
   frameworkUrl: "Build/68ce55b8b731171e26e25005508d28fe.framework.js.unityweb",
-  codeUrl: "Build/67a77ab337d8714521b84be8b9fbc790.wasm.unityweb",
+  codeUrl: "Build/eaf5d4824ba2aac1cd00f97faadd43d3.wasm.unityweb",
   streamingAssetsUrl: "StreamingAssets",
   companyName: "Pixel Studio",
   productName: "Studio Dat Hang",
